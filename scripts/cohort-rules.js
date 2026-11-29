@@ -29,6 +29,9 @@ export default {
   // `notes`: the section notes by id ({ data: [{ id, note }] } or { id: note }). A section's
   // `Insight` then holds an id, not the text: Section Metadata is published with the page, the
   // notes file is previewed and not published, so its numbers stay out of the live site.
+  // no Optel data yet: the panels size these rules on the DA fake-data sheet (/optel/fake-data)
+  // with aem-optel-clients from GitHub Pages (engine/ew-panel/data.js)
+  fakeData: { base: 'https://martinbuergi.github.io/aem-optel-clients/' },
   insights: {
     src: '/cohorts/cohorts.json', notes: '/cohorts/insights.json', label: 'Synthetic Optel', pages: { '/pricing': 'Pricing', '/demo': 'Demo', '/register': 'Free trial' },
   },
