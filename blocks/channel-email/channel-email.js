@@ -52,8 +52,7 @@ function sections(record) {
 }
 
 function drawSection({ prefix, f }, index) {
-  const section = el('section', `channel-email-section channel-email-${prefix}`);
-  section.append(image(f.image, f.title ?? '', index === 0));
+  const section = el('section', `channel-email-section channel-email-${prefix}`, image(f.image, f.title ?? '', index === 0));
   const copy = el('div', 'channel-email-copy');
   if (f.title) copy.append(el(index === 0 ? 'h1' : 'h2', '', f.title));
   if (f.subtitle) copy.append(el('p', 'channel-email-subtitle', f.subtitle));
