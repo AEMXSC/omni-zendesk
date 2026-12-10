@@ -29,6 +29,7 @@
 }
 
 .channel-app .channel-app-section {
+  overflow: hidden;
   padding: 20px;
   border-radius: var(--za-radius);
   background-color: var(--za-cream);
