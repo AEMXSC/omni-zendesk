@@ -82,7 +82,7 @@
 
 .channel-app .channel-app-stats {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 8px;
   margin: 0;
   padding: 0;
@@ -123,4 +123,34 @@
 
 .channel-app .channel-app-hp-stats .channel-app-stats strong {
   color: var(--za-lime);
+}
+
+/* On a phone-width screen (a phone, or SC Studio's phone preview) the device is the frame:
+   draw the app screen edge to edge, without a phone mockup inside it. */
+@media (width < 600px) {
+  .channel-app {
+    padding: 0;
+  }
+
+  .channel-app .channel-app-phone {
+    max-width: none;
+    border: 0;
+    border-radius: 0;
+  }
+
+  .channel-app .channel-app-status {
+    display: none;
+  }
+
+  .channel-app .channel-app-screen {
+    padding: 16px 12px 24px;
+  }
+
+  .channel-app .channel-app-stats strong {
+    font-size: 20px;
+  }
+
+  .channel-app .channel-app-stats li {
+    padding: 12px 6px;
+  }
 }
